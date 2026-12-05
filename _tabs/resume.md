@@ -113,6 +113,6 @@ See the [Projects page](/projects/) for additional details.
 
 Enterprise network engineering, cybersecurity, cloud security, threat intelligence, infrastructure resilience, automation, and applied technical research.
 
-## Contact
+## About
 
-Please visit the [Contact page](/contact/) for professional enquiries.
+Please visit the [About page](/about/) for professional enquiries.
